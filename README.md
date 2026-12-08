@@ -43,12 +43,12 @@ Comedy is random. Taste is subjective. Please don’t judge me by this joke. �
 <details><summary>☀️ Weather in My City</summary>
 I live in Warsaw. 🧜🏻‍♀️
 
-Temperature 🌡️: 272.92 K, -0.23°C
+Temperature 🌡️: 273.35 K, 0.2°C
 
-Atmospheric pressure 💨: 1024 hPa
+Atmospheric pressure 💨: 1017 hPa
 
-Humidity 💦: 95%
+Humidity 💦: 86%
 
-Weather ☔️: overcast clouds
+Weather ☔️: broken clouds
 
 </details>
